@@ -73,6 +73,9 @@ A hardened, multi-arch **Fail2ban** container built on **Debian 13 (`trixie-slim
 
 ## Quick Start
 
+> **Volume ownership note:** `docker-compose.example.yml` defaults to a named Docker volume so non-root runtime permissions (`1000:1000`) are initialized automatically; if switching to a host bind mount, pre-create the directory owned by `1000:1000` (`mkdir -p ./data && chown 1000:1000 ./data`) before `docker compose up -d`.
+
+
 ```bash
 docker run -d --name fail2ban --network host --restart unless-stopped \
   --cap-drop ALL --cap-add NET_ADMIN --cap-add NET_RAW \

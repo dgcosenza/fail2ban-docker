@@ -9,6 +9,8 @@ services:
     cap_add:
       - NET_ADMIN
       - NET_RAW
+    security_opt:
+      - no-new-privileges:true
     environment:
       TZ: "Etc/UTC"
       F2B_LOG_LEVEL: "INFO"
@@ -20,5 +22,8 @@ services:
       F2B_IPTABLES_CHAIN: "DOCKER-USER"
       F2B_IPTABLES_MODE: "nftables"
     volumes:
-      - ./data:/data
+      - fail2ban_data:/data
       - /var/log:/var/log:ro
+
+volumes:
+  fail2ban_data:
