@@ -36,7 +36,7 @@ A hardened, multi-arch **Fail2ban** container built on **Debian 13 (`trixie-slim
 
 ## Overview
 
-`dgcosenza/fail2ban` monitors host or container log files and enforces dynamic `nftables` or `iptables` ban rules on the host network namespace. It installs the official SHA-256-verified upstream Fail2ban package with full Python 3.13 `pyasynchat`/`pyasyncore`/`systemd` support, drops unused tools, runs under `tini` PID 1, and exposes a live `fail2ban-client ping` `HEALTHCHECK`.
+`dgcosenza/fail2ban` monitors host or container log files and enforces dynamic `nftables` or `iptables` ban rules on the host network namespace. It installs the official SHA-256-verified upstream Fail2ban package with Python 3.13 (`python3-systemd`, `python3-pyinotify`, and Fail2ban's built-in asyncore/asynchat compatibility), drops unused tools, runs under `tini` PID 1, and exposes a live `fail2ban-client ping` `HEALTHCHECK`.
 
 ## Current Versions
 
@@ -141,7 +141,7 @@ docker buildx build --platform linux/amd64 --load -t dgcosenza/fail2ban:local .
 
 ## Design Decisions
 
-- **Official upstream `.deb` on Debian 13:** Guarantees full compatibility with Python 3.13 (`python3-pyasynchat`, `python3-pyasyncore`) and clean dpkg/Trivy visibility without unpinned pip installs.
+- **Official upstream `.deb` on Debian 13:** Guarantees full compatibility with Python 3.13 (`python3-systemd`, `python3-pyinotify`) and clean dpkg/Trivy visibility without unpinned pip installs.
 - **`nftables` default with `iptables` fallback:** Matches modern Debian 13 / Ubuntu 24.04–26.04 kernel netfilter stacks.
 
 ## License

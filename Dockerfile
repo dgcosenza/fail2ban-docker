@@ -39,8 +39,7 @@ RUN apt-get update \
         iptables \
         nftables \
         python3 \
-        python3-pyasynchat \
-        python3-pyasyncore \
+        python3-pyinotify \
         python3-systemd \
         tini \
         tzdata \
