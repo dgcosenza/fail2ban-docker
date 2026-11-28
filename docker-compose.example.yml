@@ -1,0 +1,24 @@
+services:
+  fail2ban:
+    image: dgcosenza/fail2ban:latest
+    container_name: fail2ban
+    network_mode: host
+    restart: unless-stopped
+    cap_drop:
+      - ALL
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    environment:
+      TZ: "Etc/UTC"
+      F2B_LOG_LEVEL: "INFO"
+      F2B_LOG_TARGET: "STDOUT"
+      F2B_DB_PURGE_AGE: "1d"
+      F2B_MAX_RETRY: "5"
+      F2B_FIND_TIME: "10m"
+      F2B_BAN_TIME: "10m"
+      F2B_IPTABLES_CHAIN: "DOCKER-USER"
+      F2B_IPTABLES_MODE: "nftables"
+    volumes:
+      - ./data:/data
+      - /var/log:/var/log:ro
