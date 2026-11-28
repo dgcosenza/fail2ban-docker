@@ -6,7 +6,8 @@ TMPDIR="$(mktemp -d)"
 
 cleanup() {
   docker rm -f "$CTR" >/dev/null 2>&1 || true
-  rm -rf "$TMPDIR"
+  docker run --rm --user 0 -v "${TMPDIR}:/cleanup" --entrypoint sh "$IMAGE" -c 'rm -rf /cleanup/*' >/dev/null 2>&1 || true
+  rm -rf "$TMPDIR" 2>/dev/null || true
 }
 trap cleanup EXIT
 
