@@ -48,9 +48,9 @@ A hardened, multi-arch **Fail2ban** container built on **Debian 13 (`trixie-slim
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Uncompressed size (per arch) | `amd64: 51.6 MB, arm64: 171.8 MB` |
-| Last verified build (UTC) | `2026-11-28` |
-| Published multi-arch digest | `dgcosenza/fail2ban@sha256:900c8dc7a785896b65b179bb4058907306823d9c4c5fa573ce389aebc7604f57` |
-| GHCR mirror | `ghcr.io/dgcosenza/fail2ban@sha256:900c8dc7a785896b65b179bb4058907306823d9c4c5fa573ce389aebc7604f57` |
+| Last verified build (UTC) | `2026-11-29` |
+| Published multi-arch digest | `dgcosenza/fail2ban@sha256:2ab0be1fcb96ad427c4c30c95a51be2f13e446a11adb64577772f1ffb631bb41` |
+| GHCR mirror | `ghcr.io/dgcosenza/fail2ban@sha256:2ab0be1fcb96ad427c4c30c95a51be2f13e446a11adb64577772f1ffb631bb41` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (24 upstream-unfixed) |
 <!-- versions:end -->
