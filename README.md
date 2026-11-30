@@ -23,7 +23,7 @@
 [![Last Commit](https://img.shields.io/github/last-commit/dgcosenza/fail2ban-docker?logo=github)](https://github.com/dgcosenza/fail2ban-docker/commits/main)
 [![Docker Pulls](https://img.shields.io/docker/pulls/dgcosenza/fail2ban?logo=docker&logoColor=white)](https://hub.docker.com/r/dgcosenza/fail2ban)
 [![Docker Image Size](https://img.shields.io/docker/image-size/dgcosenza/fail2ban/latest?logo=docker&logoColor=white)](https://hub.docker.com/r/dgcosenza/fail2ban)
-[![Registries: Docker Hub + GHCR](https://img.shields.io/badge/registries-Docker%20Hub%20%2B%20GHCR-2496ED?logo=docker&logoColor=white)](https://github.com/dgcosenza/fail2ban-docker/pkgs/container/fail2ban)
+[![Registries: Docker Hub + GHCR + GitLab](https://img.shields.io/badge/registries-Docker%20Hub%20%2B%20GHCR%20%2B%20GitLab-2496ED?logo=docker&logoColor=white)](https://github.com/dgcosenza/fail2ban-docker/pkgs/container/fail2ban)
 [![Packaging License: MIT](https://img.shields.io/badge/packaging-MIT-blue?logo=opensourceinitiative&logoColor=white)](https://github.com/dgcosenza/fail2ban-docker/blob/main/LICENSE)
 [![Upstream License](https://img.shields.io/badge/upstream-GPL--2.0--or--later-green?logo=opensourceinitiative&logoColor=white)](https://github.com/fail2ban/fail2ban/blob/master/COPYING)
 [![GitHub Issues](https://img.shields.io/github/issues/dgcosenza/fail2ban-docker?logo=github)](https://github.com/dgcosenza/fail2ban-docker/issues)
@@ -33,6 +33,7 @@ A hardened, multi-arch **Fail2ban** container built on **Debian 13 (`trixie-slim
 
 - **Docker Hub:** [`dgcosenza/fail2ban`](https://hub.docker.com/r/dgcosenza/fail2ban)
 - **GitHub Container Registry (GHCR):** [`ghcr.io/dgcosenza/fail2ban`](https://github.com/dgcosenza/fail2ban-docker/pkgs/container/fail2ban) (identical signed multi-arch digest)
+- **GitLab Container Registry:** [`registry.gitlab.com/dgcosenza/containers/fail2ban`](https://gitlab.com/dgcosenza/containers/container_registry) (identical signed digest)
 - **Source Repository:** [`dgcosenza/fail2ban-docker`](https://github.com/dgcosenza/fail2ban-docker)
 
 ## Overview
@@ -51,6 +52,7 @@ A hardened, multi-arch **Fail2ban** container built on **Debian 13 (`trixie-slim
 | Last verified build (UTC) | `2026-11-30` |
 | Published multi-arch digest | `dgcosenza/fail2ban@sha256:822b68c4706fb92e68df510eec9340c5609850beb95ef7a8c19e834fceb0bdae` |
 | GHCR mirror | `ghcr.io/dgcosenza/fail2ban@sha256:822b68c4706fb92e68df510eec9340c5609850beb95ef7a8c19e834fceb0bdae` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/fail2ban@sha256:822b68c4706fb92e68df510eec9340c5609850beb95ef7a8c19e834fceb0bdae` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (24 upstream-unfixed) |
 <!-- versions:end -->
