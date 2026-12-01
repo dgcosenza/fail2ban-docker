@@ -33,7 +33,7 @@ A hardened, multi-arch **Fail2ban** container built on **Debian 13 (`trixie-slim
 
 - **Docker Hub:** [`dgcosenza/fail2ban`](https://hub.docker.com/r/dgcosenza/fail2ban)
 - **GitHub Container Registry (GHCR):** [`ghcr.io/dgcosenza/fail2ban`](https://github.com/dgcosenza/fail2ban-docker/pkgs/container/fail2ban) (identical signed multi-arch digest)
-- **GitLab Container Registry:** [`registry.gitlab.com/dgcosenza/containers/fail2ban`](https://gitlab.com/dgcosenza/containers/container_registry) (identical signed digest)
+- **GitLab Container Registry:** [`registry.gitlab.com/dgcosenza/containers/fail2ban`](https://gitlab.com/dgcosenza/containers/container_registry/13089845) (identical signed digest)
 - **Source Repository:** [`dgcosenza/fail2ban-docker`](https://github.com/dgcosenza/fail2ban-docker)
 
 ## Overview
@@ -58,6 +58,8 @@ A hardened, multi-arch **Fail2ban** container built on **Debian 13 (`trixie-slim
 <!-- versions:end -->
 
 ## Supported Tags
+
+Identical signed multi-arch digests are published to **Docker Hub** (`dgcosenza/fail2ban`), **GHCR** (`ghcr.io/dgcosenza/fail2ban`), and **GitLab Container Registry** (`registry.gitlab.com/dgcosenza/containers/fail2ban`).
 
 | Tag | Policy | Description |
 | --- | --- | --- |
@@ -128,6 +130,8 @@ cosign verify \
   --certificate-oidc-issuer="https://token.actions.githubusercontent.com" \
   ghcr.io/dgcosenza/fail2ban:latest
 
+# Identical signed digests are also verifiable on Docker Hub (dgcosenza/fail2ban:latest) and GitLab (registry.gitlab.com/dgcosenza/containers/fail2ban:latest)
+
 gh attestation verify oci://ghcr.io/dgcosenza/fail2ban:latest --owner dgcosenza
 ```
 
@@ -147,7 +151,7 @@ docker buildx build --platform linux/amd64 --load -t dgcosenza/fail2ban:local .
 
 ## Update Policy
 
-[`.github/workflows/daily.yml`](https://github.com/dgcosenza/fail2ban-docker/blob/main/.github/workflows/daily.yml) runs daily at **05:27 UTC** with `--no-cache`: resolves latest `fail2ban/fail2ban` release + SHA-256 and `debian:13.8-slim` digest; runs live jail smoke + Dive + Trivy + Grype gates on `amd64` and `arm64`; publishes identical Cosign-signed SLSA L3 digests to Docker Hub and GHCR (plus optional secondary OCI mirrors); syncs docs & Hub overview; and manages a single `ci-failure` issue.
+[`.github/workflows/daily.yml`](https://github.com/dgcosenza/fail2ban-docker/blob/main/.github/workflows/daily.yml) runs daily at **05:27 UTC** with `--no-cache`: resolves latest `fail2ban/fail2ban` release + SHA-256 and `debian:13.8-slim` digest; runs live jail smoke + Dive + Trivy + Grype gates on `amd64` and `arm64`; publishes identical Cosign-signed SLSA L3 digests to Docker Hub, GHCR, and GitLab Container Registry; syncs docs & Hub overview; and manages a single `ci-failure` issue.
 
 ## Design Decisions
 
