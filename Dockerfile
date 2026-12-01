@@ -44,7 +44,7 @@ RUN apt-get update \
         tini \
         tzdata \
         whois \
-    && curl -fsSLo /tmp/fail2ban.deb "${FAIL2BAN_DEB_URL}" \
+    && curl -fsSL --retry 5 --retry-all-errors --retry-delay 3 -o /tmp/fail2ban.deb "${FAIL2BAN_DEB_URL}" \
     && echo "${FAIL2BAN_DEB_SHA256}  /tmp/fail2ban.deb" | sha256sum -c - \
     && apt-get install -y --no-install-recommends /tmp/fail2ban.deb \
     && rm -f /tmp/fail2ban.deb \
