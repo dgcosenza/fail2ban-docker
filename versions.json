@@ -12,7 +12,7 @@
   ],
   "sizes_mb": {
     "amd64": "51.1",
-    "arm64": "166.8"
+    "arm64": "166.9"
   },
   "signed": true,
   "slsa_provenance": true,
@@ -23,10 +23,10 @@
   "base_image": "debian:trixie-slim",
   "base_digest": "sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0",
   "debian_version": "13.8",
-  "build_date": "2026-12-08",
-  "built_at_utc": "2026-12-08T16:58:21Z",
-  "image_digest": "dgcosenza/fail2ban@sha256:6c3a77f24d9b840370c8ea24c0e74a30fc1379a1c57434bcab54ca761f756c44",
-  "ghcr_digest": "ghcr.io/dgcosenza/fail2ban@sha256:6c3a77f24d9b840370c8ea24c0e74a30fc1379a1c57434bcab54ca761f756c44",
+  "build_date": "2026-12-09",
+  "built_at_utc": "2026-12-09T19:13:02Z",
+  "image_digest": "dgcosenza/fail2ban@sha256:ce249b0fbe08958e14fac968d912891f55a8b90f2d9b4e7d70a3e1416bff3d35",
+  "ghcr_digest": "ghcr.io/dgcosenza/fail2ban@sha256:ce249b0fbe08958e14fac968d912891f55a8b90f2d9b4e7d70a3e1416bff3d35",
   "fixable_critical_high": 0,
   "unfixed_cves": [
     "CVE-2025-69720",
