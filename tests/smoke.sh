@@ -46,8 +46,8 @@ if [ "$(docker inspect -f '{{.State.Health.Status}}' "$CTR")" != "healthy" ]; th
 fi
 
 echo "==> Verifying fail2ban-client ping, active jail, and version"
-docker exec "$CTR" fail2ban-client ping | grep -q "pong"
-docker exec "$CTR" fail2ban-client status smoke | grep -q "Status for the jail: smoke"
+docker exec "$CTR" fail2ban-client ping | grep "pong" >/dev/null
+docker exec "$CTR" fail2ban-client status smoke | grep "Status for the jail: smoke" >/dev/null
 docker exec "$CTR" fail2ban-server --version
 
 echo "==> Negative healthcheck test (stopped daemon / missing socket)"
