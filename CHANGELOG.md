@@ -11,9 +11,8 @@ Maintainer: **Daniel G. Cosenza from FNX Labs**.
 - Verified components: Fail2ban `1.1.1`, Base OS `Debian 13.8 (trixie-slim)`.
 - Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
 - Upstream status: no new upstream release since previous build; refreshed base OS and dependencies.
-- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (28 upstream-unfixed).
-- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/fail2ban@sha256:c1011b4cca608065056ed814e4ff76ba6369d9a55bd8d567f3a68b09d3986e3a` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
-
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (30 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/fail2ban@sha256:f11c8d1409954eed6978a9534d41a0bdd0a8e2c1678c7a883082d21f1827ebcc` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
 ---
 
 ## [1.1.1] — 2026-12-21
