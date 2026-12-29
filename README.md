@@ -51,10 +51,10 @@ A hardened, multi-arch **Fail2ban** container built on **Debian 13 (`trixie-slim
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Uncompressed size (per arch) | `amd64: 51.1 MB, arm64: 166.9 MB` |
-| Last verified build (UTC) | `2026-12-28` |
-| Published multi-arch digest | `dgcosenza/fail2ban@sha256:62dcc80c03b4d42fad55ccfd7ab10e006f32b82b551409a25e240dc4b3118d42` |
-| GHCR mirror | `ghcr.io/dgcosenza/fail2ban@sha256:62dcc80c03b4d42fad55ccfd7ab10e006f32b82b551409a25e240dc4b3118d42` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/fail2ban@sha256:62dcc80c03b4d42fad55ccfd7ab10e006f32b82b551409a25e240dc4b3118d42` |
+| Last verified build (UTC) | `2026-12-29` |
+| Published multi-arch digest | `dgcosenza/fail2ban@sha256:aa871b02502c91798285634095bff8d39827464156328f0e13de12399dd6f3b2` |
+| GHCR mirror | `ghcr.io/dgcosenza/fail2ban@sha256:aa871b02502c91798285634095bff8d39827464156328f0e13de12399dd6f3b2` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/fail2ban@sha256:aa871b02502c91798285634095bff8d39827464156328f0e13de12399dd6f3b2` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (31 upstream-unfixed) |
 <!-- versions:end -->
