@@ -1,1 +1,1 @@
-Hardened Fail2ban on Debian 13 (trixie-slim) with nftables/iptables, multi-arch, 0 fixable CVEs.
+Fail2ban intrusion prevention auto-banning brute-force IPs (nftables). Debian 13, 0 fixable CVEs.
